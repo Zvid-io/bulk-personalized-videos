@@ -90,7 +90,7 @@ Caveats worth knowing (also on the workflows' sticky notes):
   `?token=...` you verify in the receiver. For signed deliveries, use the
   **Zvid Trigger** node from the official package below, or register an
   account endpoint via `POST /api/webhooks` — see the
-  [webhook docs](https://docs.zvid.io/automation/webhooks).
+  [webhook docs](https://docs.zvid.io/docs/automation/webhooks/).
 - `render.failed` events carry only the `jobId` and error (credits are
   refunded automatically); completed events are mapped back to their CSV row
   via the `-r<row>` suffix the submit workflow bakes into every job name.
